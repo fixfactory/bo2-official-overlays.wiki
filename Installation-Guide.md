@@ -83,3 +83,9 @@ From SimHub's **Left main menu**, select **benofficial2** to access the overlay 
 For streaming, get the web source url by selecting **Copy OBS browser address to clipboard** from the **More** menu on an overlay in the overlay list.
 
 For a two-PC streaming setup, replace **127.0.0.1** by the **IP Address** of your **Gaming PC**.
+
+## Help
+
+For general help with using SimHub, don't hesitate to get help on the [official SimHub Discord server](https://discord.com/invite/nBBMuX7).
+
+For help with the benofficial2 plugin and overlays, join [Ben's Official Discord Server](https://discord.gg/s2834nmdYx).
