@@ -76,7 +76,7 @@ From SimHub's **Left main menu**, select **benofficial2** to access the overlay 
   <img src="Images/Screenshots/Overlay-Options.png" width="600"/>
 </p>
 
-*Tip: To see the effect for the options in real-time as you change them, launch iRacing in a Pratice Session and go in-car so that the overlays become visible. Then ALT-TAB to Sim Hub and tweak options.*
+*Tip: To see the effect for the options in real-time as you change them, launch iRacing in a Practice Session and go in-car so that the overlays become visible. Then ALT-TAB to Sim Hub and tweak options.*
 
 ## 4) Optional setup in OBS
 
