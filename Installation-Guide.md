@@ -17,17 +17,17 @@ If you are updating from an older version, simply run the new installer to insta
 When launching SimHub for the first time after installing the overlays, SimHub will ask if you want to enable the benofficial2 plugin. **Enable** it and toggle **Show in left main menu** to be able to configure the overlay options.
 
 <p align="center">
-  <img width="500" alt="benofficial2-Plugin" src="https://github.com/user-attachments/assets/4524ec65-0544-4b84-b269-d5a6500a9610" />
+  <img src="Images/Screenshots/benofficial2-Plugin.png" width="500" />
 </p>
 
 Also make sure you have not disabled the Dash Studio and Statistics plugins as they are needed to run the overlays. You can see which plugins are enabled by clicking **Add/remove features** in SimHub's left main menu.
 
 <p align="center">
-  <img width="500" alt="DashStudio-Plugin" src="https://github.com/user-attachments/assets/51472d1b-6964-4f4e-bd27-ae3d664ca0dd" />
+  <img src="Images/Screenshots/DashStudio-Plugin.png" width="500" />
 </p>
 
 <p align="center">
-  <img width="500" alt="Statistics-Plugin" src="https://github.com/user-attachments/assets/ecc96df0-706a-4fc8-a022-219ca87402c5" />  
+  <img src="Images/Screenshots/Statistics-Plugin.png" width="500" />
 </p>
 
 *Note: since version 2.0 the RSC plugins are no longer needed to run the overlays. They can be disabled to reduce CPU usage if you don't need them for anything else.*
@@ -39,13 +39,13 @@ Also make sure you have not disabled the Dash Studio and Statistics plugins as t
 Once installed, the overlays will show up in **SimHub** in the **Dash Studio** menu under the **Overlays** tab. From there, create a **New overlay layout** and add the overlays you want to use. You'll be able to adjust the screen position and size for each overlay. Then **Save layout**.
 
 <p align="center">
-  <img width="400" alt="Overlay-Layout" src="https://github.com/user-attachments/assets/924d8737-e39c-4bc4-9728-3835e73bc4e9" />
+  <img src="Images/Screenshots/Overlay-Layout.png" width="400"/>
 </p>
 
 Make sure to toggle **Visible** **ON** and **Hidden** **OFF**. Also toggle the **AUTO** load button so they conveniently load everytime you run SimHub. Now overlays will become visible on their own when in-car.
 
-<p align="center"> 
-  <img width="506" height="269" alt="SimHub-Layout" src="https://github.com/user-attachments/assets/423928e2-7903-47ce-a01d-7d6fec5c0821" />
+<p align="center">
+  <img src="Images/Screenshots/SimHub-Layout.png" width="506" height="269" />
 </p>
 
 ## 2) Important iRacing Configuration
@@ -61,7 +61,7 @@ This is to ensure that iRacing sends the complete telemetry data for every car i
 From SimHub's **Left main menu**, select **benofficial2** to access the overlay configuration options. Various options can be changed there to change the look and behavior of the overlays.
 
 <p align="center">
-  <img width="600" alt="Standings-Options" src="https://github.com/user-attachments/assets/d514f957-57a2-4900-b75d-270c688db34b" />
+  <img src="Images/Screenshots/Standings-Options.png" width="600"/>
 </p>
 
 ## 4) Optional setup in OBS
