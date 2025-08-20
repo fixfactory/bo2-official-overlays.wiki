@@ -84,7 +84,7 @@ For streaming, get the web source url by selecting **Copy OBS browser address to
 
 For a two-PC streaming setup, replace **127.0.0.1** by the **IP Address** of your **Gaming PC**.
 
-## Help
+# Help
 
 For general help with using SimHub, don't hesitate to get help on the [official SimHub Discord server](https://discord.com/invite/nBBMuX7).
 
