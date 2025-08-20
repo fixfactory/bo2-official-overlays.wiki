@@ -6,7 +6,11 @@
 
 ## 2) Install benofficial2's Official Overlays
 
-[Download benofficial2's Official Overlays](https://github.com/fixfactory/bo2-official-overlays/releases) from the releases page and run the installer. You will be able to choose which overlays you wish to install. Comes with an uninstaller. If you are updating from an older version, simply run the installer to install over. Your layouts and configuration options will persist.
+[Download benofficial2's Official Overlays](https://github.com/fixfactory/bo2-official-overlays/releases) from the releases page and run the installer. You will be able to choose which overlays you wish to install. Comes with an uninstaller.
+
+If you are updating from an older version, simply run the new installer to install over. Your layouts and configuration options will persist.
+
+*Note: for the security-minded power-user, you can also install without running the installer. See the [Manual Installation Guide](Manual-Installation-Guide).*
 
 ## 3) Launch SimHub and enable benofficial2 plugin
 
@@ -27,8 +31,6 @@ Also make sure you have not disabled the Dash Studio and Statistics plugins as t
 </p>
 
 *Note: since version 2.0 the RSC plugins are no longer needed to run the overlays. They can be disabled to reduce CPU usage if you don't need them for anything else.*
-
-*Note: for the security-minded power-user, you can also install without running the installer by cloning this repo and copying all the folders from `\Overlays` and pasting them in this SimHub directory: `C:\Program Files (x86)\SimHub\DashTemplates`. Then compile the plugin in `\Plugin` with Visual Studio and copy `benofficial2.Plugin.dll` to `C:\Program Files (x86)\SimHub`.*
 
 # How to Use
 
