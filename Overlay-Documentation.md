@@ -2,12 +2,11 @@
 
 This overlay shows the fuel consumption, indicates when to pit and calculates how much fuel to add. It can also automatically set the fuel to add for you when entering pit lane (OFF by default).
 
-### Fuel Remaining
+### Remaining
 
 This section of the overlay shows how much **Fuel** is left in the tank and how far we can go in terms of **Laps** and **Time** based on the recent consumption.
 
 Note: The **Laps Remaining** estimate considers the **Fuel Reserve** setting (0.5 liters by default). This means that a value of 1.0 while crossing the finish line estimates that you have exactly 1 lap of fuel left before hitting the reserve, so expect to cross the line on the next lap with 0.5 liters left and a 0.0 laps estimate.
-
 
 <p align="center">
   <img src="Images/Screenshots/FuelCalc-Extra.png" width="350"/>
@@ -39,13 +38,11 @@ Note: The calculation for fuel to add does not use the recent consumption averag
 
 **+1 Lap** is the target consumption needed to be able to pit one lap later than currently estimated.
 
-
 ### Options
 
 See the benofficial2 plugin options to access all the options affecting the fuel calculations and to turn ON **Auto Fuel**.
 
 You can also hide parts of the overlay if, for example, you don't need to see the fuel remaining because you have it on the Dash Overlay.
-
 
 # Setup Fuel Calculator
 
