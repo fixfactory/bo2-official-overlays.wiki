@@ -46,7 +46,7 @@ You can also hide parts of the overlay if, for example, you don't need to see th
 
 # Setup Fuel Calculator
 
-Shows up only when in the garage / setup screen and tells you how much fuel is needed to put in the setup to start each session. Supports heat races and will determine if the race is limited by time or laps when both are specified. Useful for leagues that have a custom race length.
+This overlay shows up only when in the garage / setup screen and tells you how much fuel is needed to put in the setup to start each session. Supports heat races and will determine if the race is limited by time or laps when both are specified. Useful for leagues that have a custom race length.
 
 <p align="center">
   <img src="Images/Screenshots/SetupFuelCalc-Official.png" width="350"/>
