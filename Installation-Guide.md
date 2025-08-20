@@ -39,6 +39,10 @@ Also make sure you have not disabled the Dash Studio and Statistics plugins as t
 Once installed, the overlays will show up in **SimHub** in the **Dash Studio** menu under the **Overlays** tab. From there, create a **New overlay layout** and add the overlays you want to use. You'll be able to adjust the screen position and size for each overlay. Then **Save layout**.
 
 <p align="center">
+  <img src="Images/Screenshots/DashStudio-New-Layout.png" width="600"/>
+</p>
+
+<p align="center">
   <img src="Images/Screenshots/Overlay-Layout.png" width="400"/>
 </p>
 
@@ -50,19 +54,29 @@ Make sure to toggle **Visible** **ON** and **Hidden** **OFF**. Also toggle the *
 
 ## 2) Important iRacing Configuration
 
+These steps are needed to ensure iRacing sends the complete telemetry data for every car in the session so that the overlays can work properly.
+
 1) Select the highest **Connection Speed** in the iRacing UI (the launcher). Go to **Settings** (bottom left corner) and navigate to **Options** > **Network**.
 
-2) Set the **Max Cars** setting to **63** in iRacing in-game **Graphic Settings** and restart the game.
+<p align="center">
+  <img src="Images/Screenshots/Options-Network.png" width="600" />
+</p>
 
-This is to ensure that iRacing sends the complete telemetry data for every car in the session so the overlays work properly.
+2) Set the **Max Cars** setting to **63** in iRacing in-game **Graphic Options** and restart the game.
+
+<p align="center">
+  <img src="Images/Screenshots/Options-Max-Cars.png" width="500" />
+</p>
 
 ## 3) Configure overlay options
 
 From SimHub's **Left main menu**, select **benofficial2** to access the overlay configuration options. Various options can be changed there to change the look and behavior of the overlays.
 
 <p align="center">
-  <img src="Images/Screenshots/Standings-Options.png" width="600"/>
+  <img src="Images/Screenshots/Overlay-Options.png" width="600"/>
 </p>
+
+*Tip: To see the effect for the options in real-time as you change them, launch iRacing in a Pratice Session and go in-car so that the overlays become visible. Then ALT-TAB to Sim Hub and tweak options.*
 
 ## 4) Optional setup in OBS
 
