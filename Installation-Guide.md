@@ -10,7 +10,7 @@
 
 If you are updating from an older version, simply run the new installer to install over. Your layouts and configuration options will persist.
 
-*Note: for the security-minded power-user, you can also install without running the installer. See the [Manual Installation Guide](Manual-Installation-Guide).*
+*Note: Anti-virus programs often wrongly report the installer as malware because it is made with the open-source NSIS application. This is a false positive and can be safely ignored. You can also install without running the installer. See the [Manual Installation Guide](Manual-Installation-Guide).*
 
 ## 3) Launch SimHub and enable benofficial2 plugin
 
