@@ -44,7 +44,8 @@ The **Add** field shows how much fuel to add to make it to the end (or to the ne
 
 See the benofficial2 plugin options to access all the options affecting the fuel calculations and to turn ON **Auto Fuel**.
 
-You can also hide parts of the overlay if, for example, you don't need to see the fuel remaining because you have it on the Dash Overlay.
+> [!TIP]
+> You can also hide parts of the overlay if, for example, you don't need to see the fuel remaining because you have it on the Dash Overlay.
 
 # Setup Fuel Calculator
 
