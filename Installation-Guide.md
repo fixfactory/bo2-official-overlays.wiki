@@ -10,7 +10,8 @@
 
 If you are updating from an older version, simply run the new installer to install over. Your layouts and configuration options will persist.
 
-*Note: Anti-virus programs often wrongly report the installer as malware because it is made with the open-source NSIS application. This is a false positive and can be safely ignored. You can also install without running the installer. See the [Manual Installation Guide](Manual-Installation-Guide).*
+> [!NOTE]
+> Anti-virus programs often wrongly report the installer as malware because it is made with the open-source NSIS application. This is a false positive and can be safely ignored. You can also install without running the installer. See the [Manual Installation Guide](Manual-Installation-Guide).
 
 ## 3) Launch SimHub and enable benofficial2 plugin
 
@@ -30,7 +31,8 @@ Also make sure you have not disabled the Dash Studio and Statistics plugins as t
   <img src="Images/Screenshots/Statistics-Plugin.png" width="500" />
 </p>
 
-*Note: since version 2.0 the RSC plugins are no longer needed to run the overlays. They can be disabled to reduce CPU usage if you don't need them for anything else.*
+> [!NOTE]
+> Since version 2.0 the RSC plugins are no longer needed to run the overlays. They can be disabled to reduce CPU usage if you don't need them for anything else.
 
 # How to Use
 
@@ -52,11 +54,13 @@ Make sure to toggle **Visible** **ON** and **Manual** visibility. The overlays w
   <img src="Images/Screenshots/SimHub-Layout.png" width="400" />
 </p>
 
-You can also toggle the **AUTO** load button on your layout so they conveniently load everytime you run SimHub.
+> [!TIP]
+> You can also toggle the **AUTO** load button on your layout so they conveniently load everytime you run SimHub.
 
 ## 2) Important iRacing Configuration
 
-These steps are needed to ensure iRacing sends the complete telemetry data for every car in the session so that the overlays can work properly.
+> [!IMPORTANT]
+> These steps are needed to ensure iRacing sends the complete telemetry data for every car in the session so that the overlays can work properly.
 
 1) Select the highest **Connection Speed** in the iRacing UI (the launcher). Go to **Settings** (bottom left corner) and navigate to **Options** > **Network**.
 
@@ -78,7 +82,8 @@ From SimHub's **Left main menu**, select **benofficial2** to access the overlay 
   <img src="Images/Screenshots/Overlay-Options.png" width="600"/>
 </p>
 
-*Tip: To see the effect for the options in real-time as you change them, launch iRacing in a Practice Session and go in-car so that the overlays become visible. Then ALT-TAB to Sim Hub and tweak options.*
+> [!TIP]
+> To see the effect for the options in real-time as you change them, launch iRacing in a Practice Session and go in-car so that the overlays become visible. Then ALT-TAB to Sim Hub and tweak options.
 
 ## 4) Optional setup in OBS
 
