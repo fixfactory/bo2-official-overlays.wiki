@@ -6,7 +6,8 @@ This overlay shows the fuel consumption, indicates when to pit and calculates ho
 
 This section of the overlay shows how much **Fuel** is left in the tank and how far we can go in terms of **Laps** and **Time** based on the recent consumption.
 
-Note: The **Laps Remaining** estimate considers the **Fuel Reserve** setting (0.5 liters by default). This means that a value of 1.0 while crossing the finish line estimates that you have exactly 1 lap of fuel left before hitting the reserve, so expect to cross the line on the next lap with 0.5 liters left and a 0.0 laps estimate.
+> [!NOTE]
+> The **Laps Remaining** estimate considers the **Fuel Reserve** setting (0.5 liters by default). This means that a value of 1.0 while crossing the finish line estimates that you have exactly 1 lap of fuel left before hitting the reserve, so expect to cross the line on the next lap with 0.5 liters left and a 0.0 laps estimate.
 
 <p align="center">
   <img src="Images/Screenshots/FuelCalc-Extra.png" width="350"/>
@@ -28,7 +29,8 @@ The yellow **Box** indicator lights up when it's time to pit this lap, otherwise
 
 The **Add** field shows how much fuel to add to make it to the end (or to the next stop). The value will be negative when no stop is needed and there is extra fuel.
 
-Note: The calculation for fuel to add does not use the recent consumption average, but instead uses a percentile (65th by default) of the whole consumption history. This ensures that a recently low consumption would not cause an underestimation of the fuel needed.
+> [!NOTE]
+> The calculation for fuel to add does not use the recent consumption average, but instead uses a percentile (65th by default) of the whole consumption history. This ensures that a recently low consumption would not cause an underestimation of the fuel needed.
 
 ### Consumption
 
@@ -58,4 +60,5 @@ A blinking **Fuel Warning** lights up when you're about to grid with an under-fu
   <img src="Images/Screenshots/Fuel-Warning.png" width="200"/>
 </p>
 
-Note: The options affecting the fuel calculations (extra consumption, extra laps, etc.) are shared with the [Fuel Calculator](#fuel-calculator).
+> [!NOTE]
+> The options affecting the fuel calculations (extra consumption, extra laps, etc.) are shared with the [Fuel Calculator](#fuel-calculator).
