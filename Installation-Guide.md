@@ -48,11 +48,15 @@ Once installed, the overlays will show up in **SimHub** in the **Dash Studio** m
   <img src="Images/Screenshots/Overlay-Layout.png" width="400"/>
 </p>
 
-Make sure to toggle **Visible** **ON** and **Manual** visibility. The overlays will become visible on their own when in-car. Some overlays have an option **Hide in replay** that you can turn off if you want that specific overlay to be visible during replays when out of the car.
+> [!IMPORTANT]
+> Make sure to toggle **Visible** **ON** and **Manual** visibility. The overlays will become visible on their own when in-car. 
 
 <p align="center">
   <img src="Images/Screenshots/SimHub-Layout.png" width="400" />
 </p>
+
+> [!TIP]
+> Some overlays have an option **Hide in replay** that you can turn off if you want that specific overlay to be visible during replays when out of the car.
 
 > [!TIP]
 > You can also toggle the **AUTO** load button on your layout so they conveniently load everytime you run SimHub.
