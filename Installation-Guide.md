@@ -48,11 +48,13 @@ Once installed, the overlays will show up in **SimHub** in the **Dash Studio** m
   <img src="Images/Screenshots/Overlay-Layout.png" width="400"/>
 </p>
 
+Now you can start your overlay layout manually by clicking its **Load** button.
+
 > [!TIP]
 > You can also choose a layout to **auto start** so it is conveniently loaded everytime you run SimHub or a specific game.
 
 > [!IMPORTANT]
-> Make sure to toggle **Manual** and the green **Forced hidden** in the layout settings. The overlays are designed to become visible on their own when they should be. For example, Twitch Chat needs to be visible even when the game is closed.
+> Make sure to toggle **Manual** and the green **Forced hidden** in the layout settings when loaded. The overlays are designed to become visible on their own when they should be. For example, Twitch Chat needs to be visible even when the game is closed.
 
 <p align="center">
   <img src="Images/Screenshots/SimHub-Layout.png" width="400" />
