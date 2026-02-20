@@ -49,7 +49,7 @@ Once installed, the overlays will show up in **SimHub** in the **Dash Studio** m
 </p>
 
 > [!IMPORTANT]
-> Make sure to toggle **Visible** **ON** and **Manual** visibility. The overlays will become visible on their own when in-car. 
+> Make sure to toggle **Manual** and the green **Forced hidden** in the layout settings. The overlays are designed to become visible on their own when they should be. For example, Twitch Chat needs to be visible even when the game is closed.
 
 <p align="center">
   <img src="Images/Screenshots/SimHub-Layout.png" width="400" />
@@ -69,13 +69,13 @@ Once installed, the overlays will show up in **SimHub** in the **Dash Studio** m
 1) Select the highest **Connection Speed** in the iRacing UI (the launcher). Go to **Settings** (bottom left corner) and navigate to **Options** > **Network**.
 
 <p align="center">
-  <img src="Images/Screenshots/Options-Network.png" width="600" />
+  <img src="Images/Screenshots/Options-Network.png" width="700" />
 </p>
 
-2) Set the **Max Cars** setting to **63** in iRacing in-game **Graphic Options** and restart the game.
+2) Set the **Max Cars** setting to **63** in the iRacing in-game **Graphics Settings** and restart the game.
 
 <p align="center">
-  <img src="Images/Screenshots/Options-Max-Cars.png" width="500" />
+  <img src="Images/Screenshots/Options-Max-Cars.png" width="700" />
 </p>
 
 ## 3) Configure overlay options
@@ -83,7 +83,7 @@ Once installed, the overlays will show up in **SimHub** in the **Dash Studio** m
 From SimHub's **Left main menu**, select **benofficial2** to access the overlay configuration options. Various options can be changed there to change the look and behavior of the overlays.
 
 <p align="center">
-  <img src="Images/Screenshots/Overlay-Options.png" width="600"/>
+  <img src="Images/Screenshots/Overlay-Options.png" width="700"/>
 </p>
 
 > [!TIP]
