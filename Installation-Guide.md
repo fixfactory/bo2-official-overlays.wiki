@@ -48,6 +48,9 @@ Once installed, the overlays will show up in **SimHub** in the **Dash Studio** m
   <img src="Images/Screenshots/Overlay-Layout.png" width="400"/>
 </p>
 
+> [!TIP]
+> You can also choose a layout to **auto start** so it is conveniently loaded everytime you run SimHub or a specific game.
+
 > [!IMPORTANT]
 > Make sure to toggle **Manual** and the green **Forced hidden** in the layout settings. The overlays are designed to become visible on their own when they should be. For example, Twitch Chat needs to be visible even when the game is closed.
 
@@ -57,9 +60,6 @@ Once installed, the overlays will show up in **SimHub** in the **Dash Studio** m
 
 > [!TIP]
 > Some overlays have an option **Hide in replay** that you can turn off if you want that specific overlay to be visible during replays when out of the car.
-
-> [!TIP]
-> You can also toggle the **AUTO** load button on your layout so they conveniently load everytime you run SimHub.
 
 ## 2) Important iRacing Configuration
 
