@@ -74,7 +74,7 @@ Now you can start your overlay layout manually by clicking its **Load** button.
   <img src="Images/Screenshots/Options-Network.png" width="700" />
 </p>
 
-2) Set the **Max Cars** setting to **63** in the iRacing in-game **Graphics Settings** and restart the game.
+2) Set the **Max Cars** setting to **71** in the iRacing in-game **Graphics Settings** and restart the game.
 
 <p align="center">
   <img src="Images/Screenshots/Options-Max-Cars.png" width="700" />
